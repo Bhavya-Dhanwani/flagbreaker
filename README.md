@@ -61,7 +61,9 @@ npm test                 # tests of the search itself
    ```
 2. Run your tests through it:
    ```bash
-   npx github:Bhavya-Dhanwani/flagbreaker --upstream https://flagsmith.example.com -- npm test
+   git clone https://github.com/Bhavya-Dhanwani/flagbreaker
+   # then, from your own project folder (the tool has no runtime dependencies):
+   node path/to/flagbreaker/src/cli.mjs --upstream https://flagsmith.example.com -- npm test
    ```
 
 Exit code: `0` nothing found, `1` problems (or flaky/incomplete run), `2` could not start. That makes it a CI gate.
